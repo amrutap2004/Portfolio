@@ -1,43 +1,53 @@
-# Portfolio - Amruta Patil
+# 🌟 Personal Portfolio Website
 
-A modern, responsive portfolio website showcasing my projects and skills as a Computer Science Engineering student.
+Welcome to my personal portfolio!
+This website showcases my skills, projects, education, and experience as a Computer Science & Engineering student and web developer.
 
-## 🚀 Live Demo
-Open `portfolio.html` in your browser to view the portfolio.
+## 🚀 Features
 
-## 📁 Project Structure
+- Responsive and modern UI
+- Smooth navigation
+- Sections:
+  - Home
+  - About
+  - Skills
+  - Projects
+  - Contact
+- Built with HTML, CSS, JavaScript
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|------------|----------|
+| HTML5 | Structure of the website |
+| CSS3 | Styling & Layout |
+| JavaScript | Interactivity |
+| GitHub Pages | Hosting the website |
+
+## 📂 Project Structure
+
 ```
-Portfolio/
-├── portfolio.html    # Main HTML file
-├── style.css        # Styling
-├── app.js          # JavaScript functionality
-├── Project1.jpg    # DevWell project image
-├── Project2.jpg    # NextStep project image
-├── Project3.jpg    # TextUtils project image
-└── README.md       # This file
+├── portfolio.html
+├── style.css
+├── app.js
+├── Project1.jpg
+├── Project2.jpg
+├── Project3.jpg
+└── README.md
 ```
 
-## 🛠️ Technologies Used
-- HTML5
-- CSS3
-- JavaScript
-- Responsive Design
+## 🔗 Live Demo
 
-## 📋 Features
-- **Responsive Design** - Works on all devices
-- **Smooth Navigation** - Single-page application with smooth scrolling
-- **Project Showcase** - Displays key projects with descriptions
-- **Skills Section** - Organized by technology categories
-- **Contact Information** - Multiple ways to connect
+👉 **View Portfolio:** https://amrutap2004.github.io/Portfolio/
 
-## 🎯 Projects Featured
-1. **DevWell Health Monitor** - Python desktop app for health monitoring
-2. **NextStep AI Career Coach** - MERN stack AI mentorship platform
-3. **TextUtils** - React-based text analyzer web application
+## 📬 Contact Me
 
-## 🚀 How to Run
-1. Clone or download this repository
-2. Open `portfolio.html` in any modern web browser
-3. Navigate through sections using the navigation menu
----
-© 2025 Amruta Patil. All rights reserved.
+If you'd like to collaborate or give feedback, feel free to reach out:
+
+- **Email:** amrutapatil2004@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/amruta-patil-2522a3260/
+- **GitHub:** https://github.com/amrutap2004
+
+## ⭐ Support
+
+If you like this portfolio, feel free to star ⭐ the repository!
