@@ -1,3 +1,19 @@
+// ---------- Typing Effect ----------
+const typingText = document.getElementById('typing-text');
+const text = "Hi, I'm Amruta Patil 👋";
+let index = 0;
+
+function typeWriter() {
+    if (index < text.length) {
+        typingText.textContent += text.charAt(index);
+        index++;
+        setTimeout(typeWriter, 100);
+    }
+}
+
+// Start typing effect when page loads
+window.addEventListener('load', typeWriter);
+
 // ---------- Smooth Scroll for Navigation ----------
 document.querySelectorAll("nav ul li a").forEach(link => {
     link.addEventListener("click", function(e) {
